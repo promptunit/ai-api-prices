@@ -2,7 +2,7 @@
   "source": "https://www.promptunit.ai/ai-api-pricing",
   "description": "AI API prices read once a day from each vendor's own pricing page. USD per 1 million tokens.",
   "license": "CC BY 4.0, credit PromptUnit (https://www.promptunit.ai/ai-api-pricing)",
-  "checkedAt": "2026-11-30T16:10:37.008Z",
+  "checkedAt": "2026-12-02T02:46:30.276Z",
   "vendorsNotRead": [],
   "vendors": {
     "openai": {
@@ -698,20 +698,6 @@
       "contextWindow": 1000000,
       "releasedAt": "2026-02-17",
       "page": "https://www.promptunit.ai/ai-api-pricing/claude-sonnet-4-6"
-    },
-    {
-      "vendor": "anthropic",
-      "apiId": "claude-sonnet-4-5",
-      "name": "Claude Sonnet 4.5",
-      "input": 3,
-      "output": 15,
-      "cachedInput": 0.3,
-      "cacheWrite": 3.75,
-      "longPrompt": null,
-      "notes": [],
-      "contextWindow": 1000000,
-      "releasedAt": "2025-09-29",
-      "page": "https://www.promptunit.ai/ai-api-pricing/claude-sonnet-4-5"
     },
     {
       "vendor": "anthropic",
