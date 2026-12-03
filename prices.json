@@ -2,7 +2,7 @@
   "source": "https://www.promptunit.ai/ai-api-pricing",
   "description": "AI API prices read once a day from each vendor's own pricing page. USD per 1 million tokens.",
   "license": "CC BY 4.0, credit PromptUnit (https://www.promptunit.ai/ai-api-pricing)",
-  "checkedAt": "2026-12-02T02:46:30.276Z",
+  "checkedAt": "2026-12-03T07:44:30.238Z",
   "vendorsNotRead": [],
   "vendors": {
     "openai": {
@@ -167,15 +167,15 @@
       "vendor": "openai",
       "apiId": "gpt-5.6-sol",
       "name": "GPT-5.6 Sol",
-      "input": 4,
-      "output": 20,
-      "cachedInput": 0.4,
-      "cacheWrite": 5,
+      "input": 5,
+      "output": 30,
+      "cachedInput": 0.5,
+      "cacheWrite": 6.25,
       "longPrompt": {
-        "input": 8,
-        "output": 30,
-        "cachedInput": 0.8,
-        "cacheWrite": 10,
+        "input": 10,
+        "output": 45,
+        "cachedInput": 1,
+        "cacheWrite": 12.5,
         "overTokens": null
       },
       "notes": [],
@@ -739,35 +739,15 @@
       "vendor": "google",
       "apiId": "gemini-4-carbon",
       "name": "Gemini 4 Carbon",
-      "input": 2,
-      "output": 10,
-      "cachedInput": 0.1,
+      "input": 4,
+      "output": 20,
+      "cachedInput": 0.2,
       "cacheWrite": null,
       "longPrompt": null,
-      "notes": [
-        "Input: $2.00 per 1M tokens through November 30, 2026, then $4.00 from December 1, 2026.",
-        "Output: $10.00 per 1M tokens through November 30, 2026, then $20.00 from December 1, 2026."
-      ],
+      "notes": [],
       "contextWindow": 1048576,
       "releasedAt": "2026-11-10",
       "page": "https://www.promptunit.ai/ai-api-pricing/gemini-4-carbon"
-    },
-    {
-      "vendor": "google",
-      "apiId": "gemini-4-argon",
-      "name": "Gemini 4 Argon",
-      "input": 2,
-      "output": 10,
-      "cachedInput": 0.1,
-      "cacheWrite": null,
-      "longPrompt": null,
-      "notes": [
-        "Input: $2.00 per 1M tokens through November 30, 2026, then $4.00 from December 1, 2026.",
-        "Output: $10.00 per 1M tokens through November 30, 2026, then $20.00 from December 1, 2026."
-      ],
-      "contextWindow": 1048576,
-      "releasedAt": "2026-10-13",
-      "page": "https://www.promptunit.ai/ai-api-pricing/gemini-4-argon"
     },
     {
       "vendor": "google",
@@ -796,6 +776,20 @@
       "contextWindow": 1048576,
       "releasedAt": "2026-11-12",
       "page": "https://www.promptunit.ai/ai-api-pricing/gemini-4-hydrogen"
+    },
+    {
+      "vendor": "google",
+      "apiId": "gemini-4-argon",
+      "name": "Gemini 4 Argon",
+      "input": 4,
+      "output": 20,
+      "cachedInput": 0.2,
+      "cacheWrite": null,
+      "longPrompt": null,
+      "notes": [],
+      "contextWindow": 1048576,
+      "releasedAt": "2026-10-13",
+      "page": "https://www.promptunit.ai/ai-api-pricing/gemini-4-argon"
     },
     {
       "vendor": "google",
@@ -892,40 +886,6 @@
       "contextWindow": 1048576,
       "releasedAt": "2025-12-17",
       "page": "https://www.promptunit.ai/ai-api-pricing/gemini-3-flash-preview"
-    },
-    {
-      "vendor": "google",
-      "apiId": "gemini-2.5-pro",
-      "name": "Gemini 2.5 Pro",
-      "input": 1.25,
-      "output": 10,
-      "cachedInput": 0.125,
-      "cacheWrite": null,
-      "longPrompt": {
-        "input": 2.5,
-        "output": 15,
-        "cachedInput": 0.25,
-        "cacheWrite": null,
-        "overTokens": 200000
-      },
-      "notes": [],
-      "contextWindow": 1048576,
-      "releasedAt": "2025-06-17",
-      "page": "https://www.promptunit.ai/ai-api-pricing/gemini-2-5-pro"
-    },
-    {
-      "vendor": "google",
-      "apiId": "gemini-2.5-flash",
-      "name": "Gemini 2.5 Flash",
-      "input": 0.3,
-      "output": 2.5,
-      "cachedInput": 0.03,
-      "cacheWrite": null,
-      "longPrompt": null,
-      "notes": [],
-      "contextWindow": 1048576,
-      "releasedAt": "2025-06-17",
-      "page": "https://www.promptunit.ai/ai-api-pricing/gemini-2-5-flash"
     },
     {
       "vendor": "google",
