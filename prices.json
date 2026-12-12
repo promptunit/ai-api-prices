@@ -2,7 +2,7 @@
   "source": "https://www.promptunit.ai/ai-api-pricing",
   "description": "AI API prices read once a day from each vendor's own pricing page. USD per 1 million tokens.",
   "license": "CC BY 4.0, credit PromptUnit (https://www.promptunit.ai/ai-api-pricing)",
-  "checkedAt": "2026-12-11T12:51:31.529Z",
+  "checkedAt": "2026-12-12T20:30:25.592Z",
   "vendorsNotRead": [],
   "vendors": {
     "openai": {
@@ -25,8 +25,8 @@
   "models": [
     {
       "vendor": "openai",
-      "apiId": "gpt-6.2-astra",
-      "name": "GPT-6.2 Astra",
+      "apiId": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
       "input": 8,
       "output": 40,
       "cachedInput": 0.4,
@@ -40,8 +40,8 @@
       },
       "notes": [],
       "contextWindow": 1050000,
-      "releasedAt": "2026-11-17",
-      "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-2-astra"
+      "releasedAt": "2026-12-11",
+      "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-3-astra"
     },
     {
       "vendor": "openai",
@@ -62,46 +62,6 @@
       "contextWindow": 1050000,
       "releasedAt": "2026-11-17",
       "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-2-sol"
-    },
-    {
-      "vendor": "openai",
-      "apiId": "gpt-6-astra",
-      "name": "GPT-6 Astra",
-      "input": 10,
-      "output": 50,
-      "cachedInput": 1,
-      "cacheWrite": 12.5,
-      "longPrompt": {
-        "input": 20,
-        "output": 75,
-        "cachedInput": 2,
-        "cacheWrite": 25,
-        "overTokens": null
-      },
-      "notes": [],
-      "contextWindow": 1050000,
-      "releasedAt": "2026-09-04",
-      "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-astra"
-    },
-    {
-      "vendor": "openai",
-      "apiId": "gpt-6.1-sol",
-      "name": "GPT-6.1 Sol",
-      "input": 2,
-      "output": 10,
-      "cachedInput": 0.1,
-      "cacheWrite": 2.5,
-      "longPrompt": {
-        "input": 4,
-        "output": 15,
-        "cachedInput": 0.2,
-        "cacheWrite": 5,
-        "overTokens": null
-      },
-      "notes": [],
-      "contextWindow": 1050000,
-      "releasedAt": "2026-09-29",
-      "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-1-sol"
     },
     {
       "vendor": "openai",
@@ -142,6 +102,66 @@
       "contextWindow": 1050000,
       "releasedAt": "2026-09-22",
       "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-luna"
+    },
+    {
+      "vendor": "openai",
+      "apiId": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "input": 8,
+      "output": 40,
+      "cachedInput": 0.4,
+      "cacheWrite": 10,
+      "longPrompt": {
+        "input": 16,
+        "output": 60,
+        "cachedInput": 0.8,
+        "cacheWrite": 20,
+        "overTokens": null
+      },
+      "notes": [],
+      "contextWindow": 1050000,
+      "releasedAt": "2026-11-17",
+      "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-2-astra"
+    },
+    {
+      "vendor": "openai",
+      "apiId": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "input": 10,
+      "output": 50,
+      "cachedInput": 1,
+      "cacheWrite": 12.5,
+      "longPrompt": {
+        "input": 20,
+        "output": 75,
+        "cachedInput": 2,
+        "cacheWrite": 25,
+        "overTokens": null
+      },
+      "notes": [],
+      "contextWindow": 1050000,
+      "releasedAt": "2026-09-04",
+      "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-astra"
+    },
+    {
+      "vendor": "openai",
+      "apiId": "gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
+      "input": 2,
+      "output": 10,
+      "cachedInput": 0.1,
+      "cacheWrite": 2.5,
+      "longPrompt": {
+        "input": 4,
+        "output": 15,
+        "cachedInput": 0.2,
+        "cacheWrite": 5,
+        "overTokens": null
+      },
+      "notes": [],
+      "contextWindow": 1050000,
+      "releasedAt": "2026-09-29",
+      "page": "https://www.promptunit.ai/ai-api-pricing/gpt-6-1-sol"
     },
     {
       "vendor": "openai",
