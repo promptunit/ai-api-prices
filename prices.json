@@ -2,7 +2,7 @@
   "source": "https://www.promptunit.ai/ai-api-pricing",
   "description": "AI API prices read once a day from each vendor's own pricing page. USD per 1 million tokens.",
   "license": "CC BY 4.0, credit PromptUnit (https://www.promptunit.ai/ai-api-pricing)",
-  "checkedAt": "2026-12-23T23:40:26.341Z",
+  "checkedAt": "2026-12-25T05:50:18.983Z",
   "vendorsNotRead": [
     "google"
   ],
